@@ -1,0 +1,15 @@
+This entry is licensed under GPL-3.0 (see LICENSE). It builds on:
+
+min2phase.js — csTimer's implementation of Herbert Kociemba's two-phase
+algorithm (https://github.com/cs0x7f/cstimer, src/js/lib/min2phase.js),
+GPL-3.0. Vendored unmodified; main.ts drives its Search API with a
+deterministic probe budget allocated adaptively across the cube set.
+
+cube.mjs and twophase.mjs — the make.fun kit's own two-phase 1.0.0 baseline
+files (MIT), derived from cubejs 1.3.2 (https://github.com/ldez/cubejs),
+Copyright (c) 2013-2017 Petri Lehtinen, Copyright (c) 2018 Ludovic
+Fernandez. Used here only to verify answers by replay and as a fallback.
+The MIT licence text is reproduced in the kit's baselines/two-phase/NOTICE.
+
+main.ts — original to this entry: adaptive probe allocation, verification,
+and fallback wiring.
